@@ -1,0 +1,256 @@
+
+*{margin: 0px;
+  padding: 0px;}
+
+#contenedor{width: 1000px;
+	        height: auto;
+            background: #ABE099;
+            margin: auto;}
+
+header{height: 130px;
+       position: fixed;
+       z-index: 9999;}
+
+
+
+
+#contenedorslider{width: 1000px;
+	             margin: auto;
+                 overflow: hidden;
+                 position: relative;}
+#contenedorslider ul{list-style: none;
+                     width: 60000px;
+	                 padding: 0; 
+	                  margin: 0;
+                     display: flex;
+                     animation: slide 20s infinite alternate;}
+.texto-encima h6 {
+    color: #ffffff;
+    font-size: 3.5rem; 
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.9);
+}
+
+
+#contenedorslider:after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.45);
+    z-index: 5;
+    pointer-events: none;
+}
+.texto-encima {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    text-align: center;
+    width: 90%;
+}
+
+	
+
+
+@keyframes slide{
+	0%{margin-left: 0px;}
+	20%{margin-left: 0px;}
+	
+	20%{margin-left: -1000px;}
+	35%{margin-left: -1000px;}
+	
+	40%{margin-left: -2000px;}
+	47%{margin-left: -2000px;}
+	
+	55%{margin-left: -3000px;}
+	75%{margin-left: -3000px;}
+	
+	85%{margin-left: -4000px;}
+	90%{margin-left: -4000px;}
+	
+	95%{margin-left: -5000px;}
+	100%{margin-left: -5000px;}
+}
+
+
+
+
+#menu a{text-decoration: none;
+        padding: 15px;
+        vertical-align: top;
+        position: relative;
+        left: 30px;
+        top: 10px;
+        font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+        display: inline-block;
+         z-index: 9999;}
+.logo{width: 100px;
+      position: relative;
+      left: 830px;
+      top: 2px;}
+.logo {
+  transition: transform 0.3s ease; 
+}
+
+.logo:hover {
+  transform: translateY(-10px); 
+}
+#menu{background: #FFFFFF;
+	  width: 1000px;
+      position: fixed;
+      text-decoration: none;
+      color: #333333; 
+      display: inline-block;
+      font-weight: 500;
+      transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease; }
+#menu a:hover{background-color: #28a745;
+	          color: #000000;
+	          transform: scale(1.05);
+	          text-decoration: none;
+	          
+}
+.cajacomprar{background-color: darkseagreen;
+             width: 959px;
+             padding: 20px;
+             border: solid #177317 2px;
+             text-align: center;}
+h5{color: aliceblue;
+   text-align: left;
+   font-size: 5px;
+   padding-left: 20px;}
+#Nombre{width: 40ch;}
+#correo{width: 25ch;}
+#contraseña{width: 15ch;}
+#Direccion{width: 40ch;}
+h1{color: aliceblue;
+   text-align: center;
+   font-size: 50px;}
+h4{ color: darkslategrey;
+   text-align: center;
+   font-size: 50px;}
+.botonreceta{
+    display: block;
+    width: 240px; 
+    background-color: #FFFFFF;
+	text-align: center;
+	text-decoration: none;  
+	font-family: Arial, sans-serif;
+    font-size: 18px;
+	padding: 15px 0;
+    margin: 25px auto 0 auto; }
+.boton-receta:hover {
+	background-color: #f0f0f0;}
+.contenedorvideo iframe{width: 900px;
+                        height: 600px;
+                        max-width: 100%;} 
+.contenedorvideo2 iframe{width: 997px;
+                        height: 600px;
+                        max-width: 100%;} 
+
+.linea-horizontal {
+  border: none;
+  height: 2px;
+  background-color: aliceblue;
+  width: 90%;
+   margin: 20px auto;;
+}
+
+#Seccion1{background: #4D714B;  
+           height: auto;}
+#Seccion2{background: #84C16F;
+          height: auto;
+           text-align: center;}
+
+.parrafo1{font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+          font-size: 20px;
+          line-height: 1.5;
+          text-align: justify;}
+.parrafo2{font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+          font-size: 20px;
+          line-height: 1.5;
+          text-align: justify;}
+.parrafo3{font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", "serif";
+          font-size: 20px;
+          line-height: 1.5;
+          text-align: justify;
+         padding-inline:50px;}
+
+h1{font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif"}
+h2{font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+font-size: 25px;
+color: darkslategrey;}
+h3{font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+font-size: 25px;
+color: darkslategrey;}
+h4{font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+}
+h5{font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+font-size: 50px;
+color: aliceblue;
+text-align: center;
+}
+
+.contedormapa iframe{width: 900px;
+                    height: 550px;
+                    border: 0;
+                    margin: 0;
+                    max-width: 100%;
+                    padding-inline:50px;
+                    text-align: center;}
+
+.imagenno1{width: 400px;
+           height: 300px;
+           padding: 20px;
+           transition: transform 0.3s ease;}
+.imagenno3{width: 900px;
+           height: 500px;
+           padding: 20px;
+           filter: grayscale(100%);
+           transition: filter 0.4s ease, transform 0.3s ease;
+           }
+.imagenno3:hover{
+  filter: grayscale(0%); 
+  transform: scale(1.03);
+}
+.articulo1{width: 400px;
+           height: 364px;
+           right: -60px;
+           position: relative;
+           top:1px;}
+.imagenno2{width: 400px;
+           height: 300px;
+           padding: 20px;
+           transition: transform 0.3s ease;}
+.imagenno1:hover, .imagenno2:hover {
+    transform: scale(1.05);}
+.articulo2{width: 400px;
+           height: 364px;
+           left: 505px;
+           position: relative;
+           top: -364px;}
+
+.contenedorgif img{width: 50px;
+                   height: 50px;
+	               right: -350px;
+	               position: relative;
+                   top: -50px;
+                   z-index: 10;  
+                   pointer-events: none;}
+
+
+#Seccion3{background: #AFD294;
+          height: auto;
+           text-align: center;}
+#Seccion4{background: #3A8245; 
+          height: auto;}
+footer{background: #FFFFFF;
+       height: 70px;
+       position: fixed;
+       width: 1000px;
+       bottom: 0px;
+       z-index: 100;}
